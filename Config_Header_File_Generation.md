@@ -88,11 +88,11 @@
 |1010|Arduino Nano|Time|Arduino_Time|  
 |1010|Arduino Nano|Timer|Arduino_Timer|  
 |1010|Arduino Nano|LED|Arduino_LED|  
-|1011|Tiny BLE|1011|Time|Mbed_Time|  
-|1011|Tiny BLE|1011|LED|Mbed_LED|  
-|1011|Tiny BLE|1011|Bluetooth|Mbed_Bluetooth|  
-|1011|Tiny BLE|1011|Accelerometer|Mbed_Accelerometer|  
-|1011|Tiny BLE|1011|Gyro|Mbed_Gyro|  
+|1011|Tiny BLE|Time|Mbed_Time|  
+|1011|Tiny BLE|LED|Mbed_LED|  
+|1011|Tiny BLE|Bluetooth|Mbed_Bluetooth|  
+|1011|Tiny BLE|Accelerometer|Mbed_Accelerometer|  
+|1011|Tiny BLE|Gyro|Mbed_Gyro|  
 |2001|Wifi Shield V2.0|WiFi|WiFly|  
 |2002|SIM808 Shield|GPRS|SIM_GPRS|  
 |2002|SIM808 Shield|GPS|SIM_GPS|  
